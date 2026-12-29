@@ -136,3 +136,4 @@ img,svg{display:block}button{font:inherit;color:inherit;touch-action:manipulatio
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 .fm .par>label{min-width:0}.fm input,.fm select,.fm textarea{width:100%;min-width:0}
 @media (max-width:479px){.fm .par:has([type=date]){grid-template-columns:minmax(0,1fr)}.fm [type=date]{-webkit-appearance:none;appearance:none;min-height:46px;text-align:left}}
+.est{text-wrap:balance}
